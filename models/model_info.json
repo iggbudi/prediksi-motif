@@ -1,0 +1,51 @@
+{
+  "model_name": "Batik Classifier CNN",
+  "model_type": "Transfer Learning + Fine-tuning",
+  "base_model": "MobileNetV2",
+  "num_classes": 25,
+  "class_names": [
+    "motif_Batik_Tirang Ampar",
+    "motif_batik _anggrek_pandanaran",
+    "motif_batik _dwipa_karpasa",
+    "motif_batik _kembang duren wijah rumaksara",
+    "motif_batik _kembang_esuk_sore",
+    "motif_batik _klaras_godong_gedang",
+    "motif_batik _ngrogosukmo",
+    "motif_batik _puspowarno_arum",
+    "motif_batik _putri_malu",
+    "motif_batik _ringin_cakra_mustika",
+    "motif_batik _suket",
+    "motif_batik _wahyuning sumulur",
+    "motif_batik_asmaradana",
+    "motif_batik_fraktal",
+    "motif_batik_johar kinasih",
+    "motif_batik_kontemporer",
+    "motif_batik_lasem",
+    "motif_batik_monstera",
+    "motif_batik_pekalongan",
+    "motif_batik_rimpang_asmaranala",
+    "motif_batik_semarangan",
+    "motif_batik_sulur_iwak",
+    "motif_batik_tanjungbumi",
+    "motif_ecoprint",
+    "motif_shibori"
+  ],
+  "input_shape": [
+    224,
+    224,
+    3
+  ],
+  "training_date": "2025-10-22T16:36:39.555054",
+  "model_files": {
+    "keras_model": "models/model_finetuned_final.h5",
+    "tflite_model": "models/batik_classifier.tflite",
+    "class_mapping": "models/class_mapping.json"
+  },
+  "preprocessing": {
+    "mobilenet_v2.preprocess_input": true,
+    "target_size": [
+      224,
+      224
+    ]
+  }
+}

@@ -1,0 +1,41 @@
+# Requirements untuk Batik Classifier - Transfer Learning & Fine-tuning
+# TensorFlow dan Keras
+tensorflow>=2.12.0
+keras>=2.12.0
+
+# Image processing
+Pillow>=9.0.0
+opencv-python>=4.5.0
+
+# Data manipulation dan analisis
+numpy>=1.21.0
+pandas>=1.3.0
+
+# Machine Learning utilities
+scikit-learn>=1.0.0
+
+# Visualization
+matplotlib>=3.5.0
+seaborn>=0.11.0
+
+# Progress bars
+tqdm>=4.62.0
+
+# JSON handling (built-in, tapi untuk compatibility)
+jsonschema>=4.0.0
+
+# Path handling yang lebih baik
+pathlib2>=2.3.0
+
+# Optional: Untuk GPU support (uncomment jika menggunakan GPU)
+# tensorflow-gpu>=2.12.0
+
+# Optional: Untuk deployment
+# flask>=2.0.0
+# fastapi>=0.68.0
+# uvicorn>=0.15.0
+
+# Development tools (optional)
+# jupyter>=1.0.0
+# ipython>=7.0.0
+
